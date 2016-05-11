@@ -1,0 +1,1 @@
+With ♥ from [Canonical](http://www.canonical.com/)
