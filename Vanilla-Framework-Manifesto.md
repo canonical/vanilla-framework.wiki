@@ -1,5 +1,3 @@
-## Vanilla Framework Manifesto
-
 Vanilla is an open source framework developed and continually evolved by Canonical to promote consistency, enable code reusability and improve performance across the full portfolio of Canonical sites. 
 
 These are the guiding principles;
