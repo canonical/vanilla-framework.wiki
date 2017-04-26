@@ -13,5 +13,6 @@
 - Release title should be version number preceded by `v` - example: `v1.0.0`
 - Add release notes to body
 - Hit 'Publish'
-- Initiate release of docs.vanillaframework.io ([https://github.com/ubuntudesign/docs.vanillaframework.io/wiki/Updating-production](Instructions))
+- Initiate release of docs.vanillaframework.io -
+ [https://github.com/ubuntudesign/docs.vanillaframework.io/wiki/Updating-production](Instructions)
 - Send tweet from @vanillaframewrk announcing release
