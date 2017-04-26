@@ -1,4 +1,5 @@
 - Merge all pull requests relating to the particular release milestone
+- Update app-version to the new version number https://github.com/vanilla-framework/vanilla-framework/blob/develop/scss/_settings_system.scss
 - Collate commit logs from last release and use them to prepare release notes.
 - Pull down latest code
 - Run `gulp test` and ensure no errors or warnings appear
