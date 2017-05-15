@@ -1,0 +1,2 @@
+These patterns have been proposed but are awaiting validation by being used by more than one site:
+- add .is-trisected and .is-quartered to lists - https://github.com/vanilla-framework/vanilla-framework/issues/1070
