@@ -1,5 +1,5 @@
 - Merge all pull requests relating to the particular release milestone
-- Update app-version to the new version number in [scss/_settings_system.scss](https://github.com/vanilla-framework/vanilla-framework/blob/develop/scss/_settings_system.scss) and [docs/en/index.md](https://github.com/vanilla-framework/vanilla-framework/blob/develop/scss/_settings_system.scss)
+- Update app-version to the new version number in [scss/_settings_system.scss](https://github.com/vanilla-framework/vanilla-framework/blob/develop/scss/_settings_system.scss), [docs/en/index.md](https://github.com/vanilla-framework/vanilla-framework/blob/develop/docs/en/index.md) and [docs/template.html](https://github.com/vanilla-framework/vanilla-framework/blob/develop/docs/template.html)
 - Collate commit logs from last release and use them to prepare release notes - copying the format for [previous releases](https://github.com/vanilla-framework/vanilla-framework/releases)
 - Run `./run test` and ensure no errors or warnings appear
 - Navigate to https://jenkins.demo.haus/job/release-vanilla-framework/
