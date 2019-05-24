@@ -1,17 +1,22 @@
+### Deploy vanilla framework
+
 - Merge all pull requests relating to the particular release milestone
+- Choose the correct version number, following the conventions of [semver](https://semver.org/) based on the changes included in the release
 - Update app-version to the new version number in [scss/_settings_system.scss](https://github.com/vanilla-framework/vanilla-framework/blob/develop/scss/_settings_system.scss), [docs/en/index.md](https://github.com/vanilla-framework/vanilla-framework/blob/develop/docs/en/index.md) and [docs/template.html](https://github.com/vanilla-framework/vanilla-framework/blob/develop/docs/template.html)
 - Collate commit logs from last release and use them to prepare release notes - copying the format for [previous releases](https://github.com/vanilla-framework/vanilla-framework/releases)
 - Run `./run test` and ensure no errors or warnings appear
-- Navigate to https://jenkins.demo.haus/job/release-vanilla-framework/
-- Click 'Build with Parameters'
-- Choose release level to match milestone
-- Click 'Build'
-- Follow Console Output to ensure successful build
-- Check published version has been deployed to NPM with correct version
-- Navigate to https://github.com/ubuntudesign/vanilla-framework/releases/new
-- Select correct version number from dropdown
-- Release title should be version number preceded by `v` - example: `v1.0.0`
-- Add release notes to body
-- Hit 'Publish'
-- Initiate [release of docs.vanillaframework.io](https://github.com/ubuntudesign/docs.vanillaframework.io/wiki/Updating-production)
-- Send tweet from @vanillaframewrk announcing release
+- Create a [Github release](https://github.com/canonical-web-and-design/vanilla-framework/releases/new) with the new version number and add the release notes you created earlier. Note: mark the release as a pre-release if it's an Alpha or Beta
+- Update your local tags with `git fetch --tags`
+- Check out the tag with `git checkout TAGNAME`
+- Publish the package with `npm publish` and check that your new release appears on the [NPM website](https://www.npmjs.com/package/vanilla-framework)
+
+### Deploy vanillaframework.io
+
+- Only deploy the site if the release you have prepared is a full release (i.e., not an alpha or beta build)
+- [Deploy the site to staging](https://jenkins.canonical.com/webteam/view/vanilla-framework/job/deploy-to-staging.vanillaframework.io/)
+- Check the [staging site](https://staging.vanillaframework.io/)
+- [Deploy the site to production](https://jenkins.canonical.com/webteam/view/vanilla-framework/job/deploy-to-vanillaframework.io/)
+
+### Promotion
+- New releases should be announced on the [@vanillaframewrk twitter account](https://twitter.com/vanillaframewrk)
+- Major and minor releases should also be announced in detail on the [ubuntu blog](https://blog.ubuntu.com/)
