@@ -17,6 +17,10 @@
 - Check the [staging site](https://staging.vanillaframework.io/)
 - [Deploy the site to production](https://jenkins.canonical.com/webteam/view/vanilla-framework/job/deploy-to-vanillaframework.io/)
 
+### Deploy vanillaframework.io/docs
+
+** Procedure in progress **
+
 ### Promotion
 - New releases should be announced on the [@vanillaframewrk twitter account](https://twitter.com/vanillaframewrk)
 - Major and minor releases should also be announced in detail on the [ubuntu blog](https://blog.ubuntu.com/)
