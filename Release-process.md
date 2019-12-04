@@ -19,7 +19,10 @@
 
 ### Deploy vanillaframework.io/docs
 
-** Procedure in progress **
+- [Deploy to staging](https://jenkins.canonical.com/webteam/view/vanilla-framework/job/docs.vanillaframework.io-staging/build)
+- Test the staging build
+- [Deploy to production](https://jenkins.canonical.com/webteam/view/vanilla-framework/job/docs.vanillaframework.io-production/build)
+
 
 ### Promotion
 - New releases should be announced on the [@vanillaframewrk twitter account](https://twitter.com/vanillaframewrk)
