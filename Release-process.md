@@ -19,7 +19,8 @@
 
 ### Deploy vanillaframework.io/docs
 
-- [Deploy to staging](https://jenkins.canonical.com/webteam/view/vanilla-framework/job/docs.vanillaframework.io-staging/build)
+- [Deploy to staging](https://jenkins.canonical.com/webteam/view/vanilla-framework/job/docs.vanillaframework.io-staging/build) (The use the tag that you created above)
+- Make note of the image tag (It will be in the staging deploy output and will be in this format: `Image: prod-comms.docker-registry.canonical.com/docs.vanillaframework.io:XXXXXX-XXXXXX`
 - Test the staging build
 - [Deploy to production](https://jenkins.canonical.com/webteam/view/vanilla-framework/job/docs.vanillaframework.io-production/build)
 
