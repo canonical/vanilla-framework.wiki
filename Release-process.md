@@ -19,6 +19,8 @@
 
 ### Deploy vanillaframework.io/docs
 
+** NOTE ** Vanilla docs currently use the NPM build of Vanilla and, therefore, can be out-of-sync with the framework. A workaround is to bump the version on vanilla-framework in package.json and then releasing the docs site from `master` rather than the tag.
+
 - [Deploy to staging](https://jenkins.canonical.com/webteam/view/vanilla-framework/job/docs.vanillaframework.io-staging/build) (The use the tag that you created above)
 - Make note of the image tag (It will be in the staging deploy output and will be in this format: `Image: prod-comms.docker-registry.canonical.com/docs.vanillaframework.io:XXXXXX-XXXXXX`
 - Test the [staging build](https://docs.staging.vanillaframework.io/)
