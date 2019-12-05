@@ -2,8 +2,8 @@
 
 - Merge all pull requests relating to the particular release milestone
 - Choose the correct version number, following the conventions of [semver](https://semver.org/) based on the changes included in the release
-- Update app-version to the new version number in [scss/_settings_system.scss](https://github.com/vanilla-framework/vanilla-framework/blob/develop/scss/_settings_system.scss), [docs/en/index.md](https://github.com/vanilla-framework/vanilla-framework/blob/develop/docs/en/index.md) and [docs/template.html](https://github.com/vanilla-framework/vanilla-framework/blob/develop/docs/template.html)
-- Collate commit logs from last release and use them to prepare release notes - copying the format for [previous releases](https://github.com/vanilla-framework/vanilla-framework/releases)
+- Update app-version to the new version number in [scss/_settings_system.scss](https://github.com/canonical-web-and-design/vanilla-framework/blob/master/scss/_settings_system.scss), [package.json](https://github.com/canonical-web-and-design/vanilla-framework/blob/master/package.json) and [docs/index.md](https://github.com/canonical-web-and-design/vanilla-framework/blob/master/docs/index.md)
+- Collate commit logs from last release and use them to prepare release notes - copying the format for [previous releases](https://github.com/canonical-web-and-design/vanilla-framework/releases)
 - Run `./run test` and ensure no errors or warnings appear
 - Create a [Github release](https://github.com/canonical-web-and-design/vanilla-framework/releases/new) with the new version number and add the release notes you created earlier. Note: mark the release as a pre-release if it's an Alpha or Beta
 - Update your local tags with `git fetch --tags`
@@ -19,7 +19,7 @@
 
 ### Deploy vanillaframework.io/docs
 
-** NOTE ** Vanilla docs currently use the NPM build of Vanilla and, therefore, can be out-of-sync with the framework. A workaround is to bump the version on vanilla-framework in package.json and then releasing the docs site from `master` rather than the tag.
+*NOTE* Vanilla docs currently use the NPM build of Vanilla and, therefore, can be out-of-sync with the framework. A workaround is to bump the version on vanilla-framework in package.json and then releasing the docs site from `master` rather than the tag.
 
 - [Deploy to staging](https://jenkins.canonical.com/webteam/view/vanilla-framework/job/docs.vanillaframework.io-staging/build) (The use the tag that you created above)
 - Make note of the image tag (It will be in the staging deploy output and will be in this format: `Image: prod-comms.docker-registry.canonical.com/docs.vanillaframework.io:XXXXXX-XXXXXX`
