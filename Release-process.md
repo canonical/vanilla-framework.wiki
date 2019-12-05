@@ -10,6 +10,11 @@
 - Check out the tag with `git checkout TAGNAME`
 - Publish the package with `npm publish` and check that your new release appears on the [NPM website](https://www.npmjs.com/package/vanilla-framework)
 
+### Upload to assets server
+
+- `./run build`
+- `upload-assets --url-path vanilla-framework-version-X.X.X.min.css build.min.css`
+
 ### Deploy vanillaframework.io
 
 - Only deploy the site if the release you have prepared is a full release (i.e., not an alpha or beta build)
