@@ -1,6 +1,10 @@
 ### Deploy vanilla framework
 
 - Merge all pull requests relating to the particular release milestone
+- Make sure to update all component status labels
+  - remove labels from previous minor releases
+  - add labels for all new and updated features in current release
+  - make sure labels are updated in sidebar, component docs pages, component status page
 - Choose the correct version number, following the conventions of [semver](https://semver.org/) based on the changes included in the release
 - Update app-version to the new version number in [scss/_settings_system.scss](https://github.com/canonical-web-and-design/vanilla-framework/blob/master/scss/_settings_system.scss), [package.json](https://github.com/canonical-web-and-design/vanilla-framework/blob/master/package.json) and [docs/index.md](https://github.com/canonical-web-and-design/vanilla-framework/blob/master/docs/index.md)
 - Collate commit logs from last release and use them to prepare release notes - copying the format for [previous releases](https://github.com/canonical-web-and-design/vanilla-framework/releases)
