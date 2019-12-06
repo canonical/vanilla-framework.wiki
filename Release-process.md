@@ -15,13 +15,6 @@
 - `./run build`
 - `upload-assets --url-path vanilla-framework-version-X.X.X.min.css build.min.css`
 
-### Deploy vanillaframework.io
-
-- Only deploy the site if the release you have prepared is a full release (i.e., not an alpha or beta build)
-- [Deploy the site to staging](https://jenkins.canonical.com/webteam/view/vanilla-framework/job/deploy-to-staging.vanillaframework.io/)
-- Check the [staging site](https://staging.vanillaframework.io/)
-- [Deploy the site to production](https://jenkins.canonical.com/webteam/view/vanilla-framework/job/deploy-to-vanillaframework.io/)
-
 ### Deploy vanillaframework.io/docs
 
 *NOTE* Vanilla docs currently use the NPM build of Vanilla and, therefore, can be out-of-sync with the framework. A workaround is to bump the version on vanilla-framework in package.json and then releasing the docs site from `master` rather than the tag.
@@ -31,6 +24,14 @@
 - Test the [staging build](https://docs.staging.vanillaframework.io/)
 - [Deploy to production](https://jenkins.canonical.com/webteam/view/vanilla-framework/job/docs.vanillaframework.io-production/build)
 
+### Deploy vanillaframework.io
+
+- Only deploy the site if the release you have prepared is a full release (i.e., not an alpha or beta build)
+- Staging should be automatically deployed when merged.
+  - [Deploy the site to staging](https://jenkins.canonical.com/webteam/view/vanilla-framework/job/vanillaframework.io-staging/)
+- Check the [staging site](https://staging.vanillaframework.io/)
+- Deploy to production on http://releases.demo.haus/
+  - or [Deploy the site to production directly on jenkins](https://jenkins.canonical.com/webteam/view/vanilla-framework/job/vanillaframework.io-production/)
 
 ### Promotion
 - New releases should be announced on the [@vanillaframewrk twitter account](https://twitter.com/vanillaframewrk)
