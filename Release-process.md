@@ -17,7 +17,7 @@
 ### Upload to assets server
 
 - `./run build`
-- `upload-assets --url-path vanilla-framework-version-X.X.X.min.css build.min.css`
+- `upload-assets --url-path vanilla-framework-version-X.X.X.min.css build.css`
 
 ### Deploy vanillaframework.io/docs
 
