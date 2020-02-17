@@ -6,9 +6,9 @@
   - add labels for all new and updated features in current release
   - make sure labels are updated in sidebar, component docs pages, component status page
 - Choose the correct version number, following the conventions of [semver](https://semver.org/) based on the changes included in the release
-  - If the release is only bugfixes, it should be a patch release _._.X
-  - Any added features (new components or new variants/modifiers to existing components) should lead to minor _.X._ version
-  - Any big breaking changes should happen in major X._._ release - there should happen rarely and be carefully planned
+  - If the release is only bugfixes, it should be a patch release v.v.**X**
+  - Any added features (new components or new variants/modifiers to existing components) should lead to minor v.**X**.v version
+  - Any big breaking changes should happen in major **X**.v.v release - there should happen rarely and be carefully planned
 - Update version of the framework in relevant places:
   - bump current version in [package.json](https://github.com/canonical-web-and-design/vanilla-framework/blob/master/package.json)
   - bump version in [scss/_settings_system.scss](https://github.com/canonical-web-and-design/vanilla-framework/blob/master/scss/_settings_system.scss)
