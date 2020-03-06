@@ -48,20 +48,10 @@ In case that fails, here are manual steps to release to assets server:
 - `upload-assets --url-path vanilla-framework-version-X.X.X.min.css build/css/build.css`
 
 
-### Deploy docs.vanillaframework.io
-
-- [Staging](https://jenkins.canonical.com/webteam/view/vanilla-framework/job/docs.vanillaframework.io-staging/) should be automatically deployed on every push to master
-- Test the [staging build](https://docs.staging.vanillaframework.io/)
-- Deploy to production on http://releases.demo.haus/
-  - or [Deploy the site to production directly on jenkins](https://jenkins.canonical.com/webteam/view/vanilla-framework/job/docs.vanillaframework.io-production/)
-
 ### Deploy vanillaframework.io
 
-Only needs to be deployed when contents of the website changed or there are visible changes between Vanilla versions.
-
-- Update Vanilla version in [package.json](https://github.com/canonical-web-and-design/vanillaframework.io/blob/master/package.json#L31) to newly released version.
-- [Staging](https://jenkins.canonical.com/webteam/view/vanilla-framework/job/vanillaframework.io-staging/) should be automatically deployed when merged.
-- Check the [staging site](https://staging.vanillaframework.io/)
+- [Staging](https://jenkins.canonical.com/webteam/view/vanilla-framework/job/vanillaframework.io-staging/) should be automatically deployed on every push to master
+- Test the [staging build](https://staging.vanillaframework.io/)
 - Deploy to production on http://releases.demo.haus/
   - or [Deploy the site to production directly on jenkins](https://jenkins.canonical.com/webteam/view/vanilla-framework/job/vanillaframework.io-production/)
 
